@@ -1,0 +1,20 @@
+{
+  "name": "Loja Anomic",
+  "apps": [
+    {
+      "package": "com.example.pcmouse",
+      "name": "Mouse PC",
+      "author": "Anomic",
+      "category": "Ferramentas",
+      "version": "3.5.1",
+      "versionCode": 5,
+      "description": "Mouse virtual com cursor e touchpad flutuante, som de teclado e de mouse de PC, hover, caixas de texto e muito mais. Precisa ativar o serviço de acessibilidade.",
+      "changelog": "Cursor mais fluido, caixas de texto flutuantes, sons de mouse e novo segurar e arrastar.",
+      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V2/PCMouse.apk",
+      "sha256": "",
+      "size": 4.78,
+      "icon": "",
+      "screenshots": []
+    }
+  ]
+}
