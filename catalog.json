@@ -47,16 +47,16 @@
       "screenshots": []
     },
     {
-      "package": "Delta-2.750.2046-02.apk",
-      "name": "Delta",
-      "author": "Anomic",
+      "package": "com.roblox.client.25456_2.751.1590.apk",
+      "name": "Roblox",
+      "author": "Roblox",
       "category": "Jogos",
-      "version": "2.750.2046-02",
+      "version": "5.0",
       "versionCode": 1,
       "description": "Aplicativo Delta.",
-      "changelog": "Versão 2.750.2046-02.",
-      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V5/Delta-2.750.2046-02.apk",
-      "sha256": "3cf0ac59c25bedbfcff276631f703181852a1559954ee09ebd1be5c9385f489b",
+      "changelog": ".",
+      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V6/com.roblox.client.samsunggalaxy_.25456_2.751.1590.apk",
+      "sha256": "sha256:24433145671244a6f3ffd62f438fc713c8e27a01a0a664ef8116755419f19c03",
       "size": 0,
       "icon": "",
       "screenshots": []
