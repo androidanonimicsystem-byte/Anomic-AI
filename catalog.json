@@ -14,7 +14,11 @@
       "sha256": "",
       "size": 4.78,
       "icon": "",
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/mouse1.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/mouse2.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/mouse3.jpg"
+      ]
     },
     {
       "package": "com.anomic.ia",
@@ -23,13 +27,18 @@
       "category": "Inteligência artificial",
       "version": "1.7.0",
       "versionCode": 14,
-      "description": "Aplicativo Anomic IA.",
+      "description": "Assistente de IA para tirar dúvidas, escrever textos, gerar código e organizar ideias, com memória, plugins e modelos que funcionam offline.",
       "changelog": "Versão 1.7.0.",
       "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V3/Anomic-IA.apk",
       "sha256": "2fb63bb07405454a08588ad9671ea45206ba7f212d8c50019a7616c745a2840b",
       "size": 16.12,
       "icon": "",
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic1.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic2.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic3.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic4.jpg"
+      ]
     },
     {
       "package": "com.guardian.av",
@@ -38,13 +47,17 @@
       "category": "Segurança",
       "version": "3.0",
       "versionCode": 9,
-      "description": "App de segurança Guardian. Requer Android 11 ou mais novo.",
+      "description": "Segurança local, sem internet: proteção em tempo real, verificação de apps e arquivos e check-up do aparelho. Requer Android 11 ou mais novo.",
       "changelog": "Versão 3.0.",
       "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V4/Guardian.apk",
       "sha256": "06640a4fbee6344178838a211865da3b7e4333b02a1922bbe4b7e974e466f6fd",
       "size": 3.09,
       "icon": "",
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/guardian1.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/guardian2.jpg",
+        "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/guardian3.jpg"
+      ]
     },
     {
       "package": "com.roblox.client",
