@@ -45,6 +45,21 @@
       "size": 3.09,
       "icon": "",
       "screenshots": []
+    },
+    {
+      "package": "com.delta",
+      "name": "Delta",
+      "author": "Anomic",
+      "category": "Jogos",
+      "version": "2.750.2046-02",
+      "versionCode": 1,
+      "description": "Aplicativo Delta.",
+      "changelog": "Versão 2.750.2046-02.",
+      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V5/Delta-2.750.2046-02.apk",
+      "sha256": "3cf0ac59c25bedbfcff276631f703181852a1559954ee09ebd1be5c9385f489b",
+      "size": 0,
+      "icon": "",
+      "screenshots": []
     }
   ]
 }
