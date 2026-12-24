@@ -15,6 +15,36 @@
       "size": 4.78,
       "icon": "",
       "screenshots": []
+    },
+    {
+      "package": "com.anomic.ia",
+      "name": "Anomic IA",
+      "author": "Anomic",
+      "category": "Inteligência artificial",
+      "version": "1.7.0",
+      "versionCode": 14,
+      "description": "Aplicativo Anomic IA.",
+      "changelog": "Versão 1.7.0.",
+      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V3/Anomic-IA.apk",
+      "sha256": "2fb63bb07405454a08588ad9671ea45206ba7f212d8c50019a7616c745a2840b",
+      "size": 16.12,
+      "icon": "",
+      "screenshots": []
+    },
+    {
+      "package": "com.guardian.av",
+      "name": "Guardian",
+      "author": "Anomic",
+      "category": "Segurança",
+      "version": "3.0",
+      "versionCode": 9,
+      "description": "App de segurança Guardian. Requer Android 11 ou mais novo.",
+      "changelog": "Versão 3.0.",
+      "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V4/Guardian.apk",
+      "sha256": "06640a4fbee6344178838a211865da3b7e4333b02a1922bbe4b7e974e466f6fd",
+      "size": 3.09,
+      "icon": "",
+      "screenshots": []
     }
   ]
 }
