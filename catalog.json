@@ -74,6 +74,38 @@
       "size": 0,
       "icon": "",
       "screenshots": []
+    },
+    {
+      "package": "io.github.rippelz.rustudio",
+      "name": "RuStudio (baixar)",
+      "author": "rustudio-org",
+      "category": "Desenvolvimento",
+      "version": "",
+      "versionCode": 0,
+      "description": "Editor de lugares do Roblox feito por voluntários, em fase inicial. Baixe o APK pela página oficial do projeto. Código aberto (GPL-3.0).",
+      "changelog": "",
+      "apk": "",
+      "link": "https://web.rustudio.org/mobile",
+      "sha256": "",
+      "size": 0,
+      "icon": "",
+      "screenshots": []
+    },
+    {
+      "package": "io.github.rippelz.rustudio.source",
+      "name": "RuStudio (repositório)",
+      "author": "rustudio-org",
+      "category": "Desenvolvimento",
+      "version": "",
+      "versionCode": 0,
+      "description": "Código-fonte do RuStudio no GitHub, com as versões e as notas de cada release. Código aberto (GPL-3.0).",
+      "changelog": "",
+      "apk": "",
+      "link": "https://github.com/rustudio-org/rustudio",
+      "sha256": "",
+      "size": 0,
+      "icon": "",
+      "screenshots": []
     }
   ]
 }
