@@ -13,7 +13,7 @@
       "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V2/PCMouse.apk",
       "sha256": "",
       "size": 4.78,
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/icon_mouse.png",
       "screenshots": [
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/mouse1.jpg",
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/mouse2.jpg",
@@ -32,7 +32,7 @@
       "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V3/Anomic-IA.apk",
       "sha256": "2fb63bb07405454a08588ad9671ea45206ba7f212d8c50019a7616c745a2840b",
       "size": 16.12,
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/icon_anomic.png",
       "screenshots": [
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic1.jpg",
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/anomic2.jpg",
@@ -52,7 +52,7 @@
       "apk": "https://github.com/androidanonimicsystem-byte/Anomic-AI/releases/download/V4/Guardian.apk",
       "sha256": "06640a4fbee6344178838a211865da3b7e4333b02a1922bbe4b7e974e466f6fd",
       "size": 3.09,
-      "icon": "",
+      "icon": "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/icon_guardian.png",
       "screenshots": [
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/guardian1.jpg",
         "https://raw.githubusercontent.com/androidanonimicsystem-byte/Anomic-AI/main/guardian2.jpg",
