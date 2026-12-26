@@ -106,6 +106,17 @@
       "size": 0,
       "icon": "",
       "screenshots": []
+    },
+    {
+      "package": "com.termux",
+      "name": "Termux",
+      "author": "Termux",
+      "category": "Ferramentas",
+      "version": "",
+      "versionCode": 0,
+      "description": "Emulador de terminal e ambiente Linux para Android. Licença GPLv3.",
+      "changelog": "",
+      "link": "https://f-droid.org/packages/com.termux/"
     }
   ]
 }
