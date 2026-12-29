@@ -118,10 +118,6 @@
       "changelog": "",
       "link": "https://f-droid.org/packages/com.termux/"
     },
-    { 
-      
-  "name": "Loja Anomic",
-  "apps": [
     {
       "package": "F-Droid.apk",
       "name": "F-Droid",
