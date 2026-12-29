@@ -117,6 +117,22 @@
       "description": "Emulador de terminal e ambiente Linux para Android. Licença GPLv3.",
       "changelog": "",
       "link": "https://f-droid.org/packages/com.termux/"
+    },
+    { 
+      "package": "F-Droid.apk",
+      "name": "F-Droid",
+      "author": "F-Droid",
+      "category": "loja",
+      "version": "",
+      "versionCode": 0,
+      "description": "loja alternativa",
+      "changelog": "",
+      "apk": "",
+      "link": "https://github.com/rustudio-org/rustudio",
+      "sha256": "dac55a0d17b1edf7e7286b48cfbd70c7c52fbb32a00af062c68830a437c47959",
+      "size": 0,
+      "icon": "",
+      "screenshots": []
     }
   ]
 }
